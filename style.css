@@ -32,3 +32,7 @@ footer{padding:30px 0;background:var(--ink);color:#e4eee8}footer p{margin:0;colo
 .form-intro{max-width:720px;margin-bottom:28px}.form-notice{padding:16px 18px;border-radius:14px;background:#fff5dc;color:#6d531b;font-size:.92rem}
 @media(max-width:800px){.pet-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.adoption-tools{grid-template-columns:1fr 1fr}.adoption-tools label:first-child{grid-column:1/-1}}
 @media(max-width:540px){.pet-grid,.adoption-tools{grid-template-columns:1fr}.adoption-tools label:first-child{grid-column:auto}.pet-card>img{height:220px}.pet-card-content p{min-height:0}.pet-dialog{padding:24px}}
+
+textarea{width:100%;min-height:120px;padding:12px 14px;border:1px solid #bdcec4;border-radius:12px;background:#fff;color:var(--ink);font:inherit;resize:vertical}
+textarea:focus{border-color:var(--green);outline:3px solid rgba(47,118,91,.14)}
+button:disabled{opacity:.6;cursor:not-allowed}
