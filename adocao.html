@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f2">
+  <title>Adoção responsável | Pata Voluntária</title>
+  <meta name="description" content="Conheça como funciona a adoção responsável e veja exemplos de perfis de animais na plataforma Pata Voluntária.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html">🐾 Pata Voluntária</a>
+    <nav aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="adocao.html" aria-current="page">Adoção</a>
+      <a href="projetos.html">Projetos</a>
+      <a href="cadastro.html">Seja voluntário</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p><strong>Uma nova amizade pode começar aqui</strong></p>
+        <h1>Adotar é escolher <em>cuidar para sempre.</em></h1>
+        <p>Conheça o processo de adoção responsável, prepare sua casa e descubra como apoiar animais que precisam de acolhimento.</p>
+        <a class="btn" href="#perfis">Conhecer os perfis</a>
+        <a class="btn alt" href="cadastro.html">Quero ajudar</a>
+      </div>
+      <div class="tag"><img src="img.png" alt="Animal em um ambiente acolhedor" width="640" height="700"></div>
+    </div>
+  </section>
+
+  <section class="band" id="perfis">
+    <div class="wrap">
+      <p class="eyebrow">Galeria demonstrativa</p>
+      <h2>Encontre seu novo melhor amigo</h2>
+      <p>Use os filtros para explorar os exemplos de perfis. Os animais abaixo são ilustrativos e não representam disponibilidade real para adoção.</p>
+      <div class="adoption-tools" aria-label="Filtros de animais">
+        <label for="pet-search">Buscar por nome ou característica
+          <input id="pet-search" type="search" placeholder="Ex.: carinhoso, tranquilo..." autocomplete="off">
+        </label>
+        <label for="pet-species">Espécie
+          <select id="pet-species">
+            <option value="todos">Todas</option>
+            <option value="cachorro">Cães</option>
+            <option value="gato">Gatos</option>
+          </select>
+        </label>
+        <label for="pet-size">Porte
+          <select id="pet-size">
+            <option value="todos">Todos</option>
+            <option value="pequeno">Pequeno</option>
+            <option value="medio">Médio</option>
+            <option value="grande">Grande</option>
+          </select>
+        </label>
+      </div>
+      <p id="pet-count" class="results-count" aria-live="polite">3 perfis demonstrativos</p>
+      <div class="pet-grid" id="pet-grid">
+        <article class="pet-card" data-name="luna" data-species="cachorro" data-size="medio" data-search="luna cachorro media brincalhona companheira exemplo">
+          <img src="img.webp" alt="Fotografia ilustrativa de um cão" loading="lazy">
+          <div class="pet-card-content">
+            <span class="pet-label">Perfil ilustrativo</span>
+            <h3>Luna <span>· Cão</span></h3>
+            <p>Exemplo de perfil para apresentar história, temperamento e necessidades de um animal.</p>
+            <button class="btn pet-details" type="button" data-pet="luna">Ver perfil</button>
+          </div>
+        </article>
+        <article class="pet-card" data-name="mingau" data-species="gato" data-size="pequeno" data-search="mingau gato pequeno curioso tranquilo exemplo">
+          <img src="img.trabalho.webp" alt="Fotografia ilustrativa de um animal acolhido" loading="lazy">
+          <div class="pet-card-content">
+            <span class="pet-label">Perfil ilustrativo</span>
+            <h3>Mingau <span>· Gato</span></h3>
+            <p>Exemplo de ficha com informações importantes para uma adoção consciente.</p>
+            <button class="btn pet-details" type="button" data-pet="mingau">Ver perfil</button>
+          </div>
+        </article>
+        <article class="pet-card" data-name="tobias" data-species="cachorro" data-size="pequeno" data-search="tobias cachorro pequeno tranquilo carinhoso exemplo">
+          <img src="img.png" alt="Fotografia ilustrativa de um animal resgatado" loading="lazy">
+          <div class="pet-card-content">
+            <span class="pet-label">Perfil ilustrativo</span>
+            <h3>Tobias <span>· Cão</span></h3>
+            <p>Exemplo de apresentação com porte, rotina e perfil de convivência.</p>
+            <button class="btn pet-details" type="button" data-pet="tobias">Ver perfil</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="pet-empty" hidden>Nenhum perfil corresponde aos filtros. Experimente outra busca.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Antes de adotar, considere</h2>
+      <div class="ways">
+        <div><h3>Tempo e rotina</h3><p>Animais precisam de atenção diária, companhia, passeios ou brincadeiras e acompanhamento.</p></div>
+        <div><h3>Custos contínuos</h3><p>Planeje alimentação, vacinas, consultas veterinárias, higiene e possíveis emergências.</p></div>
+        <div><h3>Compromisso para sempre</h3><p>A adoção é uma responsabilidade de longo prazo e deve envolver todos que moram na casa.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap contact">
+      <div>
+        <h2>Quer ajudar a transformar histórias?</h2>
+        <p>Você pode apoiar a iniciativa como voluntário, divulgar campanhas ou contribuir com ações de cuidado.</p>
+        <a class="btn" href="cadastro.html">Quero ser voluntário</a>
+      </div>
+      <div class="adoption-note">
+        <h3>Como funciona a adoção?</h3>
+        <p>Em uma operação real, a organização deve confirmar a disponibilidade do animal, conversar com os interessados, orientar sobre saúde e adaptação e formalizar a adoção com responsabilidade.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<dialog id="pet-dialog" class="pet-dialog" aria-labelledby="pet-dialog-title">
+  <button class="dialog-close" type="button" aria-label="Fechar">×</button>
+  <p class="eyebrow">Perfil demonstrativo</p>
+  <h2 id="pet-dialog-title">Conheça o perfil</h2>
+  <p id="pet-dialog-description"></p>
+  <p class="note">Este é um exemplo de interface. Nenhum animal ou vaga de adoção está sendo anunciado por esta demonstração.</p>
+  <a class="btn" href="cadastro.html">Tenho interesse em ser voluntário</a>
+</dialog>
+<footer><div class="wrap"><p>© 2026 Pata Voluntária · <a href="index.html">Voltar ao início</a></p></div></footer>
+</body>
+</html>
