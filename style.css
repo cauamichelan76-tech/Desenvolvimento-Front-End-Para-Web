@@ -12,3 +12,23 @@ footer{padding:30px 0;background:var(--ink);color:#e4eee8}footer p{margin:0;colo
 @media(max-width:800px){header .wrap{min-height:70px;flex-wrap:wrap;justify-content:center;padding-block:12px}.hero{padding:52px 0 60px}.hero .wrap,.contact,.row{grid-template-columns:1fr}.tag{width:min(100%,460px);margin-inline:auto}.ways{grid-template-columns:1fr}.row:nth-child(even) img{order:0}.map{min-height:280px}}
 @media(max-width:540px){.wrap{width:min(calc(100% - 28px),1160px)}header .wrap{gap:10px}nav{justify-content:center;gap:2px}nav a{padding:8px 10px;font-size:.88rem}h1{font-size:clamp(2.35rem,12vw,3.5rem)}section{padding:56px 0}form{grid-template-columns:1fr}.full{grid-column:auto}.btn{width:100%;margin-right:0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
+/* Componentes da galeria de adoção e filtros */
+.eyebrow{margin-bottom:10px;color:var(--green);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.adoption-tools{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px;margin:30px 0 12px;padding:22px;background:var(--cream);border:1px solid var(--line);border-radius:18px}
+.adoption-tools label{margin:0}.adoption-tools input,.adoption-tools select{margin-top:7px}
+.results-count{font-size:.9rem;font-weight:700;color:var(--muted)}
+.pet-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:20px}
+.pet-card{overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 28px rgba(24,59,50,.06);transition:transform .2s,box-shadow .2s}
+.pet-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.pet-card[hidden]{display:none}.pet-card>img{width:100%;height:230px;object-fit:cover;background:var(--mint)}
+.pet-card-content{padding:22px}.pet-card-content h3{margin:8px 0}.pet-card-content h3 span{font-size:.9rem;color:var(--muted);font-weight:600}
+.pet-card-content p{min-height:76px;font-size:.94rem}.pet-label{display:inline-block;padding:5px 10px;border-radius:99px;background:var(--mint);color:var(--dark);font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.pet-card .btn{width:100%;margin:8px 0 0}.empty-state{padding:28px;border:1px dashed var(--line);border-radius:16px;text-align:center}
+.adoption-note{padding:28px;background:var(--mint);border-radius:20px}.adoption-note p{margin:0}
+.pet-dialog{width:min(560px,calc(100% - 28px));padding:34px;border:1px solid var(--line);border-radius:22px;color:var(--ink);box-shadow:var(--shadow)}
+.pet-dialog::backdrop{background:rgba(13,35,28,.58);backdrop-filter:blur(3px)}
+.dialog-close{float:right;width:38px;height:38px;border:0;border-radius:50%;background:var(--mint);color:var(--ink);font-size:1.5rem;cursor:pointer}
+.pet-dialog h2{margin-top:12px}.pet-dialog .note{margin:18px 0}
+.form-intro{max-width:720px;margin-bottom:28px}.form-notice{padding:16px 18px;border-radius:14px;background:#fff5dc;color:#6d531b;font-size:.92rem}
+@media(max-width:800px){.pet-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.adoption-tools{grid-template-columns:1fr 1fr}.adoption-tools label:first-child{grid-column:1/-1}}
+@media(max-width:540px){.pet-grid,.adoption-tools{grid-template-columns:1fr}.adoption-tools label:first-child{grid-column:auto}.pet-card>img{height:220px}.pet-card-content p{min-height:0}.pet-dialog{padding:24px}}
